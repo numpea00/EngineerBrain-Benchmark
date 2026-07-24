@@ -1,0 +1,42 @@
+{
+  "name": "engineerbrain-http-bench",
+  "version": "1.0.0",
+  "description": "Public HTTP benchmark: AI alone vs EngineerBrain keyword vs hybrid retrieval",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/numpea00/EngineerBrain-Benchmark.git"
+  },
+  "homepage": "https://github.com/numpea00/EngineerBrain-Benchmark",
+  "bugs": {
+    "url": "https://github.com/numpea00/EngineerBrain-Benchmark/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "bench": "tsx src/cli.ts",
+    "bench:json": "tsx src/cli.ts --json"
+  },
+  "keywords": [
+    "engineerbrain",
+    "mcp",
+    "benchmark",
+    "retrieval",
+    "hybrid-search"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.7.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}

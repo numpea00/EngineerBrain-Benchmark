@@ -1,0 +1,190 @@
+{
+  "generatedAt": "2026-07-24T13:01:23.886Z",
+  "methodology": "retrieval-company-knowledge",
+  "repository": "https://github.com/numpea00/EngineerBrain-Benchmark",
+  "iterations": 5,
+  "warmup": 1,
+  "modes": {
+    "none": {
+      "mode": "none",
+      "latency": null,
+      "quality": {
+        "cases": 20,
+        "meanRecall": 0,
+        "meanMrr": 0,
+        "fails": [
+          {
+            "id": "payments-thai",
+            "missing": [
+              "skills/payments-thai"
+            ]
+          },
+          {
+            "id": "odoo-thai-accounting",
+            "missing": [
+              "skills/odoo-thai-accounting"
+            ]
+          },
+          {
+            "id": "odoo-golive-blueprint",
+            "missing": [
+              "blueprints/odoo-thai-golive"
+            ]
+          },
+          {
+            "id": "websocket",
+            "missing": [
+              "skills/websocket"
+            ]
+          },
+          {
+            "id": "database-config",
+            "missing": [
+              "skills/database-config"
+            ]
+          },
+          {
+            "id": "playwright-e2e",
+            "missing": [
+              "skills/playwright-e2e"
+            ]
+          },
+          {
+            "id": "search-engine",
+            "missing": [
+              "skills/search-engine"
+            ]
+          },
+          {
+            "id": "rpa",
+            "missing": [
+              "skills/rpa"
+            ]
+          },
+          {
+            "id": "sap-integration",
+            "missing": [
+              "skills/sap-integration"
+            ]
+          },
+          {
+            "id": "redis-cache",
+            "missing": [
+              "skills/redis-cache"
+            ]
+          },
+          {
+            "id": "tailwindcss",
+            "missing": [
+              "skills/tailwindcss"
+            ]
+          },
+          {
+            "id": "chartjs",
+            "missing": [
+              "skills/chartjs"
+            ]
+          },
+          {
+            "id": "nextui-heroui",
+            "missing": [
+              "skills/nextui"
+            ]
+          },
+          {
+            "id": "line-messaging",
+            "missing": [
+              "skills/line-messaging"
+            ]
+          },
+          {
+            "id": "postgresql",
+            "missing": [
+              "skills/postgresql"
+            ]
+          },
+          {
+            "id": "qdrant-skill",
+            "missing": [
+              "skills/qdrant"
+            ]
+          },
+          {
+            "id": "friendly-ux-rule",
+            "missing": [
+              "rules/friendly-ux"
+            ]
+          },
+          {
+            "id": "api-contract",
+            "missing": [
+              "rules/api-contract"
+            ]
+          },
+          {
+            "id": "odoo-month-end",
+            "missing": [
+              "checklists/odoo-thai-month-end"
+            ]
+          },
+          {
+            "id": "bot-protection",
+            "missing": [
+              "skills/bot-protection"
+            ]
+          }
+        ]
+      }
+    },
+    "keyword": {
+      "mode": "keyword",
+      "baseUrl": "http://127.0.0.1:3101",
+      "activeBackend": "keyword",
+      "catalogTotal": 218,
+      "latency": {
+        "n": 5,
+        "minMs": 8.49,
+        "maxMs": 13.63,
+        "meanMs": 10.16,
+        "p50Ms": 9.56,
+        "p95Ms": 13.63
+      },
+      "quality": {
+        "cases": 20,
+        "meanRecall": 1,
+        "meanMrr": 0.95,
+        "fails": []
+      },
+      "paraphrase": {
+        "cases": 8,
+        "meanRecall": 0.875,
+        "meanMrr": 0.5521
+      }
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "baseUrl": "http://127.0.0.1:3100",
+      "activeBackend": "hybrid",
+      "catalogTotal": 218,
+      "latency": {
+        "n": 5,
+        "minMs": 16.18,
+        "maxMs": 54.62,
+        "meanMs": 25.25,
+        "p50Ms": 17.87,
+        "p95Ms": 54.62
+      },
+      "quality": {
+        "cases": 20,
+        "meanRecall": 1,
+        "meanMrr": 0.95,
+        "fails": []
+      },
+      "paraphrase": {
+        "cases": 8,
+        "meanRecall": 1,
+        "meanMrr": 0.8375
+      }
+    }
+  }
+}

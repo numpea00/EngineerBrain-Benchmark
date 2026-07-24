@@ -1,0 +1,143 @@
+[
+  {
+    "id": "payments-thai",
+    "text": "PromptPay Omise GBPrime",
+    "type": "skill",
+    "expectIds": ["skills/payments-thai"],
+    "k": 10
+  },
+  {
+    "id": "odoo-thai-accounting",
+    "text": "l10n_th PND withholding",
+    "type": "skill",
+    "domain": "erp",
+    "expectIds": ["skills/odoo-thai-accounting"],
+    "k": 10
+  },
+  {
+    "id": "odoo-golive-blueprint",
+    "text": "odoo-thai-golive cutover",
+    "type": "blueprint",
+    "expectIds": ["blueprints/odoo-thai-golive"],
+    "k": 10
+  },
+  {
+    "id": "websocket",
+    "text": "websocket socket-io",
+    "type": "skill",
+    "expectIds": ["skills/websocket"],
+    "k": 10
+  },
+  {
+    "id": "database-config",
+    "text": "database-config my.cnf profiles",
+    "type": "skill",
+    "expectIds": ["skills/database-config"],
+    "k": 10
+  },
+  {
+    "id": "playwright-e2e",
+    "text": "playwright storageState",
+    "type": "skill",
+    "expectIds": ["skills/playwright-e2e"],
+    "k": 10
+  },
+  {
+    "id": "search-engine",
+    "text": "Meilisearch OpenSearch",
+    "type": "skill",
+    "expectIds": ["skills/search-engine"],
+    "k": 10
+  },
+  {
+    "id": "rpa",
+    "text": "UiPath RPA pywinauto",
+    "type": "skill",
+    "expectIds": ["skills/rpa"],
+    "k": 10
+  },
+  {
+    "id": "sap-integration",
+    "text": "BAPI IDoc OData RFC",
+    "type": "skill",
+    "expectIds": ["skills/sap-integration"],
+    "k": 10
+  },
+  {
+    "id": "redis-cache",
+    "text": "allkeys-lru maxmemory avatar invalidate",
+    "type": "skill",
+    "expectIds": ["skills/redis-cache"],
+    "k": 10
+  },
+  {
+    "id": "tailwindcss",
+    "text": "tailwindcss @tailwind",
+    "type": "skill",
+    "expectIds": ["skills/tailwindcss"],
+    "k": 10
+  },
+  {
+    "id": "chartjs",
+    "text": "Chart.js react-chartjs-2",
+    "type": "skill",
+    "expectIds": ["skills/chartjs"],
+    "k": 10
+  },
+  {
+    "id": "nextui-heroui",
+    "text": "HeroUI NextUI",
+    "type": "skill",
+    "expectIds": ["skills/nextui"],
+    "k": 10
+  },
+  {
+    "id": "line-messaging",
+    "text": "replyToken X-Line-Signature",
+    "type": "skill",
+    "expectIds": ["skills/line-messaging"],
+    "k": 10
+  },
+  {
+    "id": "postgresql",
+    "text": "pg_stat_statements shared_buffers",
+    "type": "skill",
+    "expectIds": ["skills/postgresql"],
+    "k": 10
+  },
+  {
+    "id": "qdrant-skill",
+    "text": "Qdrant HNSW ef_search",
+    "type": "skill",
+    "expectIds": ["skills/qdrant"],
+    "k": 10
+  },
+  {
+    "id": "friendly-ux-rule",
+    "text": "friendly-ux empty loading",
+    "type": "rule",
+    "expectIds": ["rules/friendly-ux"],
+    "k": 10
+  },
+  {
+    "id": "api-contract",
+    "text": "api-contract pagination envelope",
+    "type": "rule",
+    "expectIds": ["rules/api-contract"],
+    "k": 10
+  },
+  {
+    "id": "odoo-month-end",
+    "text": "VAT-202 odoo-thai-month-end",
+    "type": "checklist",
+    "expectIds": ["checklists/odoo-thai-month-end"],
+    "k": 10
+  },
+  {
+    "id": "bot-protection",
+    "text": "Turnstile siteverify reCAPTCHA",
+    "type": "skill",
+    "expectIds": ["skills/bot-protection"],
+    "k": 10
+  }
+]

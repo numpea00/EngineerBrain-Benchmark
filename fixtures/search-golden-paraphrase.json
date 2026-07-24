@@ -1,0 +1,58 @@
+[
+  {
+    "id": "para-websocket",
+    "text": "how should we fan out realtime messages across Nest instances without polling",
+    "type": "skill",
+    "expectIds": ["skills/websocket"],
+    "k": 10
+  },
+  {
+    "id": "para-payments",
+    "text": "accept Thai bank QR checkout with provider webhooks",
+    "type": "skill",
+    "expectIds": ["skills/payments-thai"],
+    "k": 10
+  },
+  {
+    "id": "para-playwright",
+    "text": "browser automation tests that reuse logged-in storage for Nuxt admin",
+    "type": "skill",
+    "expectIds": ["skills/playwright-e2e"],
+    "k": 10
+  },
+  {
+    "id": "para-qdrant",
+    "text": "vector database tuning for RAG collections and payload filters",
+    "type": "skill",
+    "expectIds": ["skills/qdrant"],
+    "k": 10
+  },
+  {
+    "id": "para-line",
+    "text": "verify chat bot webhook signatures and reply while token is fresh",
+    "type": "skill",
+    "expectIds": ["skills/line-messaging"],
+    "k": 10
+  },
+  {
+    "id": "para-redis-cache",
+    "text": "evict cache keys and keep BullMQ jobs safe under memory pressure",
+    "type": "skill",
+    "expectIds": ["skills/redis-cache"],
+    "k": 10
+  },
+  {
+    "id": "para-rpa",
+    "text": "automate legacy SAP screens when no stable API exists yet",
+    "type": "skill",
+    "expectIds": ["skills/rpa"],
+    "k": 10
+  },
+  {
+    "id": "para-search-engine",
+    "text": "product catalog full-text beyond Postgres ILIKE",
+    "type": "skill",
+    "expectIds": ["skills/search-engine"],
+    "k": 10
+  }
+]
