@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-24T13:01:23.886Z",
+  "generatedAt": "2026-07-24T13:13:08.342Z",
   "methodology": "retrieval-company-knowledge",
   "repository": "https://github.com/numpea00/EngineerBrain-Benchmark",
   "iterations": 5,
@@ -143,11 +143,11 @@
       "catalogTotal": 218,
       "latency": {
         "n": 5,
-        "minMs": 8.49,
-        "maxMs": 13.63,
-        "meanMs": 10.16,
-        "p50Ms": 9.56,
-        "p95Ms": 13.63
+        "minMs": 5.85,
+        "maxMs": 15.02,
+        "meanMs": 9.5,
+        "p50Ms": 9.33,
+        "p95Ms": 15.02
       },
       "quality": {
         "cases": 20,
@@ -168,11 +168,11 @@
       "catalogTotal": 218,
       "latency": {
         "n": 5,
-        "minMs": 16.18,
-        "maxMs": 54.62,
-        "meanMs": 25.25,
-        "p50Ms": 17.87,
-        "p95Ms": 54.62
+        "minMs": 15.04,
+        "maxMs": 51.14,
+        "meanMs": 22.88,
+        "p50Ms": 16.11,
+        "p95Ms": 51.14
       },
       "quality": {
         "cases": 20,
