@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-24T13:13:08.342Z",
+  "generatedAt": "2026-07-24T14:00:48.528Z",
   "methodology": "retrieval-company-knowledge",
   "repository": "https://github.com/numpea00/EngineerBrain-Benchmark",
   "iterations": 5,
@@ -136,6 +136,31 @@
         ]
       }
     },
+    "hybrid": {
+      "mode": "hybrid",
+      "baseUrl": "http://127.0.0.1:3100",
+      "activeBackend": "hybrid",
+      "catalogTotal": 220,
+      "latency": {
+        "n": 5,
+        "minMs": 12.47,
+        "maxMs": 61.93,
+        "meanMs": 23.3,
+        "p50Ms": 13.92,
+        "p95Ms": 61.93
+      },
+      "quality": {
+        "cases": 20,
+        "meanRecall": 1,
+        "meanMrr": 0.95,
+        "fails": []
+      },
+      "paraphrase": {
+        "cases": 8,
+        "meanRecall": 1,
+        "meanMrr": 0.8375
+      }
+    },
     "keyword": {
       "mode": "keyword",
       "baseUrl": "http://127.0.0.1:3101",
@@ -159,31 +184,6 @@
         "cases": 8,
         "meanRecall": 0.875,
         "meanMrr": 0.5521
-      }
-    },
-    "hybrid": {
-      "mode": "hybrid",
-      "baseUrl": "http://127.0.0.1:3100",
-      "activeBackend": "hybrid",
-      "catalogTotal": 218,
-      "latency": {
-        "n": 5,
-        "minMs": 15.04,
-        "maxMs": 51.14,
-        "meanMs": 22.88,
-        "p50Ms": 16.11,
-        "p95Ms": 51.14
-      },
-      "quality": {
-        "cases": 20,
-        "meanRecall": 1,
-        "meanMrr": 0.95,
-        "fails": []
-      },
-      "paraphrase": {
-        "cases": 8,
-        "meanRecall": 1,
-        "meanMrr": 0.8375
       }
     }
   }

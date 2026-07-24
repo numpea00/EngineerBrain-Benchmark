@@ -1,0 +1,36 @@
+name: HTTP retrieval bench
+
+# Live HTTP bench against a running EngineerBrain (manual).
+# Repo secrets required: EB_MCP_URL, EB_READ_TOKEN
+
+on:
+  workflow_dispatch:
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Require MCP secrets
+        env:
+          EB_MCP_URL: ${{ secrets.EB_MCP_URL }}
+          EB_READ_TOKEN: ${{ secrets.EB_READ_TOKEN }}
+        run: |
+          if [ -z "$EB_MCP_URL" ] || [ -z "$EB_READ_TOKEN" ]; then
+            echo "Set repo secrets EB_MCP_URL and EB_READ_TOKEN before running this workflow."
+            exit 1
+          fi
+      - name: Run HTTP bench
+        run: pnpm bench:json
+        env:
+          EB_MCP_URL: ${{ secrets.EB_MCP_URL }}
+          EB_READ_TOKEN: ${{ secrets.EB_READ_TOKEN }}
