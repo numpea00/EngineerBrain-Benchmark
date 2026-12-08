@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-24T14:00:48.528Z",
+  "generatedAt": "2026-12-08T03:48:54.501Z",
   "methodology": "retrieval-company-knowledge",
   "repository": "https://github.com/numpea00/EngineerBrain-Benchmark",
   "iterations": 5,
@@ -136,54 +136,52 @@
         ]
       }
     },
-    "hybrid": {
-      "mode": "hybrid",
-      "baseUrl": "http://127.0.0.1:3100",
-      "activeBackend": "hybrid",
-      "catalogTotal": 220,
-      "latency": {
-        "n": 5,
-        "minMs": 12.47,
-        "maxMs": 61.93,
-        "meanMs": 23.3,
-        "p50Ms": 13.92,
-        "p95Ms": 61.93
-      },
-      "quality": {
-        "cases": 20,
-        "meanRecall": 1,
-        "meanMrr": 0.95,
-        "fails": []
-      },
-      "paraphrase": {
-        "cases": 8,
-        "meanRecall": 1,
-        "meanMrr": 0.8375
-      }
-    },
     "keyword": {
       "mode": "keyword",
-      "baseUrl": "http://127.0.0.1:3101",
+      "baseUrl": "http://127.0.0.1:3111",
       "activeBackend": "keyword",
-      "catalogTotal": 218,
       "latency": {
         "n": 5,
-        "minMs": 5.85,
-        "maxMs": 15.02,
-        "meanMs": 9.5,
-        "p50Ms": 9.33,
-        "p95Ms": 15.02
+        "minMs": 0.89,
+        "maxMs": 3.56,
+        "meanMs": 2.14,
+        "p50Ms": 1.69,
+        "p95Ms": 3.56
       },
       "quality": {
         "cases": 20,
         "meanRecall": 1,
-        "meanMrr": 0.95,
+        "meanMrr": 0.875,
         "fails": []
       },
       "paraphrase": {
         "cases": 8,
         "meanRecall": 0.875,
-        "meanMrr": 0.5521
+        "meanMrr": 0.5139
+      }
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "baseUrl": "http://127.0.0.1:3112",
+      "activeBackend": "hybrid",
+      "latency": {
+        "n": 5,
+        "minMs": 5.37,
+        "maxMs": 8.87,
+        "meanMs": 7.4,
+        "p50Ms": 7.55,
+        "p95Ms": 8.87
+      },
+      "quality": {
+        "cases": 20,
+        "meanRecall": 1,
+        "meanMrr": 0.875,
+        "fails": []
+      },
+      "paraphrase": {
+        "cases": 8,
+        "meanRecall": 0.875,
+        "meanMrr": 0.5139
       }
     }
   }
